@@ -1,6 +1,6 @@
-## Hi there 👋
+<!--## Hi there 👋
 
-<!--
+
 **DevinMoran/DevinMoran** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
@@ -14,3 +14,17 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+### Hi, I'm Devin 👋
+
+I'm interested in artificial intelligence, software development, and open source.
+
+I enjoy deep learning, mathematics, thinking, and reading.
+
+**Email** · [devinmoran008@gmail.com](mailto:devinmoran008@gmail.com)
+
+---
+
+> 上士闻道，勤而行之；中士闻道，若存若亡；下士闻道，大笑之。
+>
+> — Lao Tzu, *Tao Te Ching*, Chapter 41
